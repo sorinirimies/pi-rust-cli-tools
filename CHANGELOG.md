@@ -3,6 +3,37 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.5](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.5) — 2026-12-04
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable transitive deps for security audit ([`45e5309`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/45e5309d54e26768af80c230aa312c32703676c9))
+
+### 🔧 Build & CI
+
+- **deps:** Bump Gitea workflow actions ([`28b1236`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/28b123602643acdf733f31f33bac6ef9a25fb8ed))
+- **deps:** Bump hustcer/setup-nu from 3.29 to 3.30 (#4) ([`e017754`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/e017754156cb104fd047d1c1f06dc0985452e01b))
+- **deps:** Bump Gitea workflow actions ([`b5d30aa`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/b5d30aaec614786424e201399fbc06598b94f14f))
+- **deps:** Bump taiki-e/install-action from 2.90.2 to 2.90.6 (#6) ([`88ef9e4`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/88ef9e41118928e498074164b504672b97ddaac1))
+- **deps:** Bump Gitea workflow actions ([`ddb5c1e`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/ddb5c1e8284d7d93fb2bbb107ac2c955d41e51f9))
+- **deps:** Open an issue when the nightly fails; fix header comment ([`2b043cb`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/2b043cbe626305a563b1b2f3d11df88d343383d0))
+- **deps:** Move the nightly failure notice into scripts/ci/notify_failure.nu ([`ed362ba`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/ed362ba3ed0203f2de77f3cb4524c9515e2dd83b))
+- **deps:** Bump taiki-e/install-action from 2.90.6 to 2.90.11 (#8) ([`7ac8ee3`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/7ac8ee3835bc94573c36c25cc9d528c7ba4877cb))
+- **deps:** Bump Gitea workflow actions ([`3299bde`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/3299bde7b7df533f0c0134145980080bc9789ecf))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-11-10 (not released) ([`ee1adcc`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/ee1adcc30c28744034429797c04bcd1322913a88))
+- Nightly dev-tooling lockfile update 2026-11-11 (not released) ([`4f468a4`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/4f468a4b9d36b5acb0c51237e98119e7097ec54b))
+- Nightly dev-tooling lockfile update 2026-11-12 (not released) ([`3fdfdf5`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/3fdfdf5b4770e81aa02cd75a504598a0c8581c76))
+- Nightly dev-tooling lockfile update 2026-11-13 (not released) ([`53d929e`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/53d929efd5df7aa14021ecbcdebfd96a3c54aaea))
+- Nightly dev-tooling lockfile update 2026-11-17 (not released) ([`c2b9cb2`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/c2b9cb2785fbcb9a1afe8e241059d19af09befbe))
+- Nightly dev-tooling lockfile update 2026-11-18 (not released) ([`d507522`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/d50752289aa33e680cd322971200fca36eb85e4e))
+- Nightly dev-tooling lockfile update 2026-11-20 (not released) ([`0dcd67e`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/0dcd67e4399dc15d9e5658378a61db194d08d4e3))
+- Nightly dev-tooling lockfile update 2026-11-21 (not released) ([`a7bc917`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/a7bc9170f2663f5d73f4c71951354fbd5968ef7b))
+- Nightly dev-tooling lockfile update 2026-11-22 (not released) ([`b88f010`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/b88f010a1db5afa55e772c00de77c21a06e5b03e))
+- Nightly dev-tooling lockfile update 2026-11-24 (not released) ([`b796449`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/b7964491ecb78d101702419298bf4949a6cf5aa3))
 ## [0.1.4](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.4) — 2026-11-09
 
 
