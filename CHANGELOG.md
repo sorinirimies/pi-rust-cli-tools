@@ -3,6 +3,16 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.6](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.6) — 2026-12-05
+
+
+### 🐛 Fixes
+
+- Read both npm pack --json shapes in the quality gate (npm 12) ([`565c699`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/565c69961413e36c40297f40ae919e6820b64081))
+
+### 🔧 Build & CI
+
+- Run macOS nightly in macos.yml, not on every push ([`e36e456`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/e36e456de424e81041880daafae8f944311a9851))
 ## [0.1.5](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.5) — 2026-12-04
 
 
