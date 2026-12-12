@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/pi-rust-cli-tools.svg)](https://www.npmjs.com/package/pi-rust-cli-tools)
 [![CI](https://github.com/sorinirimies/pi-rust-cli-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/sorinirimies/pi-rust-cli-tools/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE)
 [![Audit](https://github.com/sorinirimies/pi-rust-cli-tools/actions/workflows/security.yml/badge.svg)](https://github.com/sorinirimies/pi-rust-cli-tools/actions/workflows/security.yml)
 [![Fuzz](https://github.com/sorinirimies/pi-rust-cli-tools/actions/workflows/fuzz.yml/badge.svg)](https://github.com/sorinirimies/pi-rust-cli-tools/actions/workflows/fuzz.yml)
 
@@ -64,4 +64,6 @@ Releases run in CI: **Actions → Release → Run workflow** with a bump (`patch
 
 ## License
 
-MIT
+Licensed under either of [Apache License 2.0](LICENSE-APACHE) or [MIT license](LICENSE) at your option.
+
+Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in this work, as defined in the Apache-2.0 license, shall be dual licensed as above, without any additional terms or conditions.
