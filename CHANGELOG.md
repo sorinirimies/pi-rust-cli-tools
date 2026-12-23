@@ -3,6 +3,30 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.7](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.7) — 2026-12-23
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable semver dependency ([`803cdd4`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/803cdd4867502cd4e5e41ddbeef84f5695834ab9))
+- **ci:** Reject stale dependency update artifacts ([`5292bdb`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/5292bdb2ba2cc0b17b68eb1520fba5761c34a3dc))
+
+### 🔧 Build & CI
+
+- Mirror the default branch and tags to Codeberg ([`17281a7`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/17281a7f1bf063b466a03471a44f2e4951f9830b))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`ce9a9fb`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/ce9a9fb3dac1357a3ac13eee1903cc12fe905067))
+- **deps:** Bump Gitea workflow actions ([`1851928`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/1851928b640f46f8132ccfd52d269e4c55367363))
+- Move Codeberg mirror push into a tested nu script ([`cc4367f`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/cc4367f1b500d81fa03098cd3a338172acd3bf95))
+- **deps:** Bump taiki-e/install-action from 2.90.11 to 2.90.17 (#10) ([`474f9b8`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/474f9b8cdabd87a7a0e6f63486e371182adf5506))
+- **deps:** Bump taiki-e/install-action from 2.90.17 to 2.90.19 (#11) ([`33617e3`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/33617e336407feb82016a10fc09f8bd6671f7300))
+- **deps:** Bump Gitea workflow actions ([`1ca00a9`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/1ca00a98948e8b73fa3cec2b656164ef5d0659da))
+- **deps:** Bump taiki-e/install-action from 2.90.19 to 2.91.3 (#12) ([`da6b7a9`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/da6b7a9ea67a56cd7916aa8a946d9a1b5a621837))
+- **deps:** Bump Gitea workflow actions ([`1038847`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/1038847cbc5003ef93aea9a818b8961956146809))
+- **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 (#9) ([`3dba8da`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/3dba8da3d5979756fccdf1a6ef30d4f14f36b2e7))
+
+### 🧹 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`043cf3c`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/043cf3ccfe9fe5562b8c29d2bbb8c71320cd2b2e))
 ## [0.1.6](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.6) — 2026-12-05
 
 
