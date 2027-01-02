@@ -3,6 +3,17 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.8](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.8) — 2027-01-02
+
+
+### 🐛 Fixes
+
+- **deps:** Override minimatch to patched 11.0.33, update within ranges ([`4d86dfd`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/4d86dfd09b84fef82b39b8737aec112998e10c70))
+
+### 🔧 Build & CI
+
+- **deps:** Bump taiki-e/install-action from 2.91.3 to 2.91.8 (#13) ([`7dec546`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/7dec5462da8e0d5930a7df501179c60cec4804cf))
+- **deps:** Bump Gitea workflow actions ([`bdafbde`](https://github.com/sorinirimies/pi-rust-cli-tools/commit/bdafbde567e498659405a729ed1802eb348718cc))
 ## [0.1.7](https://github.com/sorinirimies/pi-rust-cli-tools/releases/tag/v0.1.7) — 2026-12-23
 
 
